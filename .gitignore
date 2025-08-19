@@ -1,0 +1,25 @@
+# Dependencias
+node_modules/
+
+# Entornos
+.env
+.env.local
+.env.*.local
+
+# Logs y coverage
+*.log
+npm-debug.log*
+yarn-error.log*
+coverage/
+
+# Sistema/IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Builds/caches
+dist/
+build/
+out/
+.eslintcache
