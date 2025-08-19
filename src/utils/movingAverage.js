@@ -1,9 +1,9 @@
 function movingAverage(series, window) {
-  if (!Array.isArray(series) || series.some(v => typeof v !== "number" || !Number.isFinite(v))) {
-    throw new TypeError("series debe contener solo números finitos");
+  if (!Array.isArray(series) || series.some(v => typeof v !== 'number' || !Number.isFinite(v))) {
+    throw new TypeError('series debe contener solo números finitos');
   }
   if (!Number.isInteger(window) || window < 2 || window > series.length) {
-    throw new RangeError("window fuera de rango");
+    throw new RangeError('window fuera de rango');
   }
 
   const result = [];
